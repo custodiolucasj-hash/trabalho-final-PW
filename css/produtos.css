@@ -1,0 +1,109 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f3fff0;
+    margin: 0;
+    padding: 0;
+    color: #111d10;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #062404;
+    font-size: 2.4rem;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #496b46;
+    margin-bottom: 30px;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.produto-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+}
+
+.produto-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.produto-card h3 {
+    margin-top: 10px;
+    color: #328f16;
+}
+
+.descricao {
+    font-size: 0.95rem;
+    color: #556a50;
+}
+
+.preco {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #30b31f;
+}
+
+.acao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.acao input[type="number"] {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #d6c7b0;
+    border-radius: 6px;
+    background-color: #fafff9;
+}
+
+.acao button {
+    background: #42b31f;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.acao button:hover {
+    background-color: #1e8f14;
+    transform: scale(1.05);
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px 0;
+    background-color: #1bc028;
+    color: #fff;
+}

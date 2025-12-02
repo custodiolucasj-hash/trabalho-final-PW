@@ -1,0 +1,109 @@
+.main-container .welcome-text {
+    background-image: url("../img/pao-integral.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 96.7%;
+    height: 77.6vh;
+    padding: 1.4rem;
+}
+
+.main-container .welcome-text h1 {
+    font-size: 52px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    color: #f0f0f0;
+    display: block;
+    margin-top: 3.8rem;
+}
+
+.main-container .welcome-text h2 {
+    font-size: 48px;
+    color: #fff;
+    width: 70%;
+    margin: .8rem 0;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+}
+
+.main-container .welcome-text p {
+    font-size: 24px;
+    color: #fff;
+    display: block;
+    margin-top: 1rem;
+}
+
+.button {
+    padding: .8rem;
+    margin: 1.4rem;
+    background-color: #1e4e0a;
+    color: #fff;
+}
+
+.button:hover {
+    padding: .8rem;
+    background-color: #255a0e;
+    color: #c5c3b6;
+}
+
+.footer {
+    background-color: #1bc028;       
+    color: #fff;
+    padding: 40px 0 20px 0;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section p {
+    text-align: justify;
+    word-spacing: 1px;
+}
+
+.footer-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #d3cbcb;
+}
+
+.footer-copy {
+    text-align: center;
+    padding-top: 15px;
+    margin-top: 14px;
+    color: #fff;
+    font-size: 14px;
+}
+

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Reservas</title>
+        <link rel="stylesheet" href="css/header.css">
+        <link rel="stylesheet" href="css/reservas.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="nav-elements">
+                <div class="logo logo-marca">
+                    <span class="logo-name">Pastelaria Paradise</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="reservas.html">Reservas</a>
+                    <a href="produtos.html">Produtos</a>
+                    <a href="">Servi&ccedil;os</a>
+                    <a href="index.html#contactos">Contacte-nos</a>
+                </div>
+                <div class="nav-search">
+                    <input type="search" placeholder="procurar">
+                    <img src="img/icons8-search-30.png" alt="...">
+                </div>
+            </div>
+        </header>
+
+        <main class="main-container">
+            <h1>Reserva/Encomenda</h1>
+            <section class="reserva-form">
+                <form action="#" method="post">
+                    <h2>Preencha seus dados </h2>
+                    <div class="form-group">
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Edere&ccedil;o:</label>
+                        <input type="text" id="email" name="endereco">
+                    </div>
+                    <hr>
+
+                    <h2>Produtos Desejados</h2>
+                    <div class="produto">
+                        <label for="">Produto:</label>
+                        <select id="pao" name="pao">
+                            <option value="">Selecione</option>
+                            <option value="pao-carcaça">P&atilde;o normal</option>
+                            <option value="broa-milho">P&atilde; integral</option>
+                            <option value="broa-milho">P&atilde; de hamburguer</option>
+                            <option value="broa-milho">P&atilde; frances</option>
+                            <option value="broa-milho">Chamussas</option>
+                            <option value="broa-milho">Coxinhas</option>
+                            <option value="broa-milho">Arofadas</option>
+                        </select>
+
+                        <input type="number" min="0" placeholder="Quantidade">
+                    </div>
+
+                    <div class="produto">
+                        <label for="confeitaria">Confeitaria:</label>
+                        <select id="confeitaria" name="confeitaria">
+                            <option value="">Selecione</option>
+                            <option value="pastel-nata">Bolo de Anivers&atilde;rio</option>
+                            <option value="bola-berlim">Bola de casamento</option>
+                            <option value="croissant">Biscoitos</option>
+                        </select>
+
+                        <input type="number" min="0" placeholder="Quantidade">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="data">Data da Reserva/Encomenda:</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hora">Hora:</label>
+                        <input type="time" id="hora" name="hora" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="obs">Observa&ccedil;&otilde;es:</label>
+                        <textarea id="obs" name="obs" rows="4" placeholder="Alguma observação adicional?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Confirmar</button>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>
